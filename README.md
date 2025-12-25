@@ -1,16 +1,32 @@
-# React + Vite
+# 🎵 Spotify Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Spotify-inspired music player UI built using **React**, **Vite**, **Tailwind CSS**, and **Context API**.  
+This project focuses on recreating the core UI and basic playback functionality of Spotify.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 🎧 Play / Pause songs  
+- ⏭ Next & Previous track navigation  
+- 📀 Album and song listing  
+- 🟢 Interactive seek bar (UI)  
+- 📱 Fully responsive design  
+- ⚛️ Global state management using Context API  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React** – UI library  
+- **Vite** – Fast build tool  
+- **Tailwind CSS** – Utility-first styling  
+- **Context API** – State management  
+
+---
+
+## 📂 Project Setup
+
+### Clone the repository
+```bash
+git clone https://github.com/KrishnaSaiTejaSandalla/Spotify-clone.git
